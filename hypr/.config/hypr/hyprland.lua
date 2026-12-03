@@ -9,6 +9,8 @@ local colors = require("colors-hyprland")
 
 -- Env variables
 hl.env("SAL_USE_VCLPLUGIN", "qt6") -- Set libre office to use QT
+hl.env("QT_STYLE_OVERRIDE","kvantum-dark") -- Use kvantum-dark theme for QT
+hl.env("GTK_THEME","adw-gtk3-dark") -- Use adw-gtk3-dark as the GTK theme
 
 hl.on("hyprland.start", function()
     -- Notification deamon

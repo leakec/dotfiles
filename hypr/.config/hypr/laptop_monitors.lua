@@ -1,5 +1,5 @@
 -- Monitor config
-hl.monitor({output="", mode="preferred", position="auto", scale=1.0})
+hl.monitor({output="", mode="preferred", position="auto", scale=1.5})
 -- hl.monitor({output="eDP-1", disabled=true})
 -- hl.monitor({output="DP-1", mode="highres", position="auto", scale=2.0})
 
@@ -11,7 +11,6 @@ hl.monitor({output="", mode="preferred", position="auto", scale=1.0})
 -- hl.env("XDG_SESSION_TYPE","wayland")
 -- hl.env("GBM_BACKEND","nvidia-drm")
 -- hl.env("__GLX_VENDOR_LIBRARY_NAME","nvidia")
-hl.env("GTK_THEME","Arc-Dark")
 
 hl.config({
     input = {
